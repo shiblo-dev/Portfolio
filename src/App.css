@@ -1,0 +1,45 @@
+@import "tailwindcss";
+@plugin "daisyui";
+* {
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+#root {
+  max-width: 1920px;
+  margin: 0 auto;
+}
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+/* ///////////// */
+.animated-bg {
+  background: linear-gradient(270deg, #ff6b6b, #4ecdc4, #1a73e8, #33ea79);
+  background-size: 600% 600%;
+  animation: bgMove 8s ease infinite;
+}
+
+@keyframes bgMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
