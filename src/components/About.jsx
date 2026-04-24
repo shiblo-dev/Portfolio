@@ -42,10 +42,12 @@ const About = () => {
               applications that provide great user experiences and solve
               real-world problems.
             </p>
-            <a href="/public/shiblo cv.pdf" download>
-              <button className="bg-red-500 hover:bg-green-600 text-white px-6 py-3 font-bold mt-5 rounded-lg">
-                Download CV
-              </button>
+            <a
+              href="/Professional_CV.pdf"
+              download="Shiblo_CV.pdf"
+              className="bg-red-500 hover:bg-green-600 text-white px-6 py-3 font-bold my-5 rounded-lg inline-block"
+            >
+              Download CV
             </a>
           </div>
         </div>
